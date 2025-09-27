@@ -4,7 +4,7 @@
 - Crie ou seleccione um **workspace** já existente
 - No menu lateral, clique em **ML automatizado**
 
-## 1️⃣ Criação do modelo
+## Criação do modelo
 - Clique em **Novo trabalho de ML Automatizada**
 - Deixe o nome da tarefa pré-populado
 - Coloque como nome da nova experimentação **mslearn-bike-rental**
@@ -20,7 +20,7 @@
    - Faça o unzip para um diretório local e faça upload dessa pasta
    - Crie os dados
 - Selecione os dados criados e clique **Seguinte**
-- Nas definições de tarefa, coloque:
+- Nas definições de tarefa:
   - Coloque na coluna de destino **rentals (Integer)**
   - Clique em **Ver definições de configuração adicionais**, confirme que a métrica principal é **NormalizedRootMeanSquaredError** e desmarque **Explicar o melhor modelo** e **Utilizar todos os modelos suportados**
   - Nos modelos permitidos coloque **Random Forest** e **LightGBM** e guarde
@@ -32,3 +32,6 @@
 - No tipo de validação coloque **Divisão de validação de preparação** e confirme que a percentagem é 10
 - Clique em seguinte, não altere nenhuma opção e clique seguinte novamente
 - Submeta a tarefa de preparação e aguarde que o modelo termine
+
+## Ficheiros neste repositório
+- `readme.md`: Descrição passo a passo do projeto.
